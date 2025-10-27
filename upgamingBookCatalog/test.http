@@ -1,0 +1,171 @@
+### 
+GET https://localhost:7072/api/books
+
+### 
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Design Patterns",
+  "authorID": 1,
+  "publicationYear": 1994
+}
+
+### 
+GET https://localhost:7072/api/authors/1/books
+
+
+###
+GET https://localhost:7072/api/books
+
+###
+
+###
+GET https://localhost:7072/api/authors/1/books
+
+###
+
+###
+GET https://localhost:7072/api/authors/999/books
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Design Patterns",
+  "authorID": 1,
+  "publicationYear": 1994
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "",
+  "authorID": 1,
+  "publicationYear": 2020
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "   ",
+  "authorID": 1,
+  "publicationYear": 2020
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": null,
+  "authorID": 1,
+  "publicationYear": 2020
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Future Book",
+  "authorID": 1,
+  "publicationYear": 2030
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Orphan Book",
+  "authorID": 999,
+  "publicationYear": 2020
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "No Author Book",
+  "authorID": 0,
+  "publicationYear": 2020
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "",
+  "authorID": 1,
+  "publicationYear": 2030
+}
+
+###
+
+###
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Modern C# Programming",
+  "authorID": 2,
+  "publicationYear": 2025
+}
+
+###
+
+### 
+POST https://localhost:7072/api/books
+Content-Type: application/json
+
+{
+  "title": "Classic Programming",
+  "authorID": 1,
+  "publicationYear": 1985
+}
+
+###
+
+### 
+GET https://localhost:7072/api/books
+
+###
+
+
+
+###
+GET https://localhost:7072/api/authors/1
+
+###
+
+###
+GET https://localhost:7072/api/authors/2
+
+###
+
+###
+GET https://localhost:7072/api/authors/999
